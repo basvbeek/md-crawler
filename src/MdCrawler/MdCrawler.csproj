@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>md-crawler</ToolCommandName>
+    <PackageId>MdCrawler</PackageId>
+    <Description>Merge a Markdown document and its locally linked Markdown documents.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Markdig" Version="1.6.0" />
+    <InternalsVisibleTo Include="MdCrawler.Tests" />
+  </ItemGroup>
+
+</Project>
